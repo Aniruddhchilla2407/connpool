@@ -5,8 +5,8 @@ type â€” database connections, HTTP sessions, Redis clients, or anything else â€
 through a simple `create` / `close` / `validate` function interface.
 
 [![CI](https://github.com/Aniruddhchilla2407/connpool/actions/workflows/ci.yml/badge.svg)](https://github.com/Aniruddhchilla2407/connpool/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/connpool.svg)](https://pypi.org/project/connpool/)
-[![Python versions](https://img.shields.io/pypi/pyversions/connpool.svg)](https://pypi.org/project/connpool/)
+<!-- [![PyPI](https://img.shields.io/pypi/v/connpool.svg)](https://pypi.org/project/connpool/)
+[![Python versions](https://img.shields.io/pypi/pyversions/connpool.svg)](https://pypi.org/project/connpool/) -->
 
 ## Why
 
