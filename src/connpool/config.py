@@ -49,9 +49,7 @@ class PoolConfig:
         if self.max_size < 1:
             raise ValueError(f"max_size must be >= 1, got {self.max_size}")
         if self.min_size > self.max_size:
-            raise ValueError(
-                f"min_size ({self.min_size}) cannot exceed max_size ({self.max_size})"
-            )
+            raise ValueError(f"min_size ({self.min_size}) cannot exceed max_size ({self.max_size})")
         if self.acquire_timeout is not None and self.acquire_timeout < 0:
             raise ValueError("acquire_timeout must be >= 0 or None")
         if self.idle_timeout is not None and self.idle_timeout <= 0:
