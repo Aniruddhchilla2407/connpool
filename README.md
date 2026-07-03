@@ -4,7 +4,7 @@ A generic, thread-safe connection pool for Python. Works with any connection
 type — database connections, HTTP sessions, Redis clients, or anything else —
 through a simple `create` / `close` / `validate` function interface.
 
-[![CI](https://github.com/YOUR_USERNAME/connpool/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/connpool/actions/workflows/ci.yml)
+[![CI](https://github.com/YOUR_USERNAME/connpool/actions/workflows/ci.yml/badge.svg)](https://github.com/Aniruddhchilla2407/connpool/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/connpool.svg)](https://pypi.org/project/connpool/)
 [![Python versions](https://img.shields.io/pypi/pyversions/connpool.svg)](https://pypi.org/project/connpool/)
 
@@ -102,7 +102,7 @@ See [`benchmarks/bench_throughput.py`](benchmarks/bench_throughput.py) — compa
 ## Development
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/connpool.git
+git clone https://github.com/Aniruddhchilla2407/connpool.git
 cd connpool
 pip install -e ".[dev]"
 pytest
