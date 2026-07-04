@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.27.0"]
 build-backend = "hatchling.build"
 
 [project]
@@ -8,8 +8,8 @@ version = "0.1.0"
 description = "A generic, thread-safe connection pool for Python — works with any connection type."
 readme = "README.md"
 license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
-strict = true
 authors = [
     { name = "Aniruddh" }
 ]
@@ -17,7 +17,6 @@ keywords = ["connection-pool", "threading", "concurrency", "database", "http", "
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
@@ -45,9 +44,9 @@ examples = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/YOUR_USERNAME/connpool"
-Repository = "https://github.com/YOUR_USERNAME/connpool"
-Issues = "https://github.com/YOUR_USERNAME/connpool/issues"
+Homepage = "https://github.com/Aniruddhchilla2407/connpool"
+Repository = "https://github.com/Aniruddhchilla2407/connpool"
+Issues = "https://github.com/Aniruddhchilla2407/connpool/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/connpool"]
