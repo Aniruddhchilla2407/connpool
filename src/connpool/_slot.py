@@ -61,7 +61,4 @@ class Slot(Generic[T]):
 
     def __repr__(self) -> str:
         state = "in_use" if self.in_use else "idle"
-        return (
-            f"Slot({self.conn!r}, {state}, age={self.age():.1f}s, "
-            f"use_count={self.use_count})"
-        )
+        return f"Slot({self.conn!r}, {state}, age={self.age():.1f}s, use_count={self.use_count})"
