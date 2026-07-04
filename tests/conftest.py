@@ -8,8 +8,8 @@ close that one) without any real I/O or external service.
 from __future__ import annotations
 
 import threading
+from collections.abc import Callable
 from dataclasses import dataclass
-from typing import Callable
 
 import pytest
 

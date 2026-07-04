@@ -24,9 +24,9 @@ from __future__ import annotations
 
 import threading
 import time
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from contextlib import contextmanager
-from typing import Callable, Generic, TypeVar, Union
+from typing import Generic, TypeVar
 
 from ._slot import Slot
 from .config import PoolConfig
@@ -53,7 +53,7 @@ class _Unset:
 
 
 _UNSET = _Unset()
-TimeoutArg = Union[float, None, _Unset]
+TimeoutArg = float | None | _Unset
 
 
 class ConnectionPool(Generic[T]):

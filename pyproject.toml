@@ -11,7 +11,7 @@ license = "MIT"
 requires-python = ">=3.10"
 strict = true
 authors = [
-    { name = "Your Name", email = "you@example.com" }
+    { name = "Aniruddh", email = "aniruddhchilla@gmail.com" }
 ]
 keywords = ["connection-pool", "threading", "concurrency", "database", "http", "redis"]
 classifiers = [
@@ -37,6 +37,12 @@ dev = [
     "mypy>=1.8",
     "ruff>=0.4",
 ]
+examples = [
+    "requests>=2.31",
+    "psycopg2-binary>=2.9",
+    "redis>=5.0",
+    "pymongo>=4.6",
+]
 
 [project.urls]
 Homepage = "https://github.com/YOUR_USERNAME/connpool"
@@ -58,7 +64,7 @@ packages = ["connpool"]
 
 [tool.ruff]
 line-length = 100
-target-version = "py39"
+target-version = "py310"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
